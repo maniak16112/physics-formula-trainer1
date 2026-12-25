@@ -1,5 +1,3 @@
-yaml
-25 строк
 name: Build Debug APK
 
 on:
