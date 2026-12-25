@@ -1,0 +1,6 @@
+{
+  "name": "ФизФормула",
+  "description": "Тренажёр формул и законов физики для 7–11 классов и подготовки к ОГЭ/ЕГЭ с тёмной темой, конструктором формул и работой над ошибками.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
